@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: erp
+    description: "Nightly ERP extract, landed by the ingestion team into RAW.ERP."
+    database: raw
+    schema: erp
+    tables:
+      - name: plants
+        description: "One row per manufacturing plant (as typed by ERP admins - check the keys!)."
+      # TODO (MFG-101): declare products, suppliers, purchase_order_lines
+      #                 + add freshness on _loaded_at
